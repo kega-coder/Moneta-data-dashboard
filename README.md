@@ -10,13 +10,14 @@ A personal finance dashboard: transactions, budgets, savings goals, spending ana
 <img width="1541" height="932" alt="image" src="https://github.com/user-attachments/assets/9e4154e8-3c6a-4d58-ad93-146780e23bad" />
 
 ## Features
--**Transactions**: keep track of your money coming in and going out.
--**Budgets**: plan your spending and compare it with what you actually spend.
--**Savings Goals**: set targets and follow your progress.
--**Spending Analytics**: see where your money goes.
--**Recurring Payments**: keep an eye on repeat bills and subscriptions.
--**Smart Alerts**: get notified about things that need attention.
--**Financial Reports**: review a summary of your finances.
+
+- **Transactions**: keep track of your money coming in and going out.
+- **Budgets**: plan your spending and compare it with what you actually spend.
+- **Savings Goals**: set targets and follow your progress.
+- **Spending Analytics**: see where your money goes.
+- **Recurring Payments**: keep an eye on repeat bills and subscriptions.
+- **Smart Alerts**: get notified about things that need attention.
+- **Financial Reports**: review a summary of your finances.
 
 **Tech Stack**
 HTML5
@@ -37,7 +38,6 @@ The sign up and login screen is a front-end demo, not real security. Don't enter
 **Future Improvements**
 Secure authentication with a backend
 A database so data can sync across devices
-Data export and import for backups
 Better support for mobile screens
 Automated tests
 
